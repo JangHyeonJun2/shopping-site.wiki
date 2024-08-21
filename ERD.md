@@ -1,2 +1,2 @@
-ver.1 - 장바구니 기능 제외
-<img width="896" alt="Screenshot 2024-08-06 at 12 35 58 AM" src="https://github.com/user-attachments/assets/9cd9d87d-6d43-4c5b-943e-ae8dd532b40c">
+ver.1(장바구니 기능 제외)
+<img width="982" alt="Screenshot 2024-08-22 at 1 25 47 AM" src="https://github.com/user-attachments/assets/392a3b52-618a-4f73-bcdf-f0eb31d8cec6">
